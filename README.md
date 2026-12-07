@@ -3,15 +3,10 @@
 ### Transform Data. Discover Intelligence.
 
 DataSphere is a modular Enterprise Data Intelligence and AI Analytics Platform designed to simplify data management, data engineering, analytics, and machine learning workflows.
-
 Built with **React + TypeScript + Vite** on the frontend and **Python + FastAPI + SQLAlchemy 2.x** on the backend.
-
 The application currently uses **SQLite** for persistent relational storage, providing a simple, zero-configuration local development experience.
 
----
-
 ## Sprint 1 Capabilities
-
 - **Enterprise Lavender + White Design System:** Consistent CSS design tokens, collapsible multi-section sidebar, header breadcrumbs, global module search, workspace selector, modals, tables, skeletons, and error boundaries.
 - **Authentication & Route Protection:** User registration, login, secure password hashing, JWT bearer access tokens, `/api/v1/auth/me` verification, and protected React routes.
 - **Live SQLite-Backed Dashboard:**
